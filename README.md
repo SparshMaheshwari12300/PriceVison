@@ -5,9 +5,9 @@
 
 ## 📘 Overview
 
-PriceVision is a multi-modal machine learning project developed as part of the Amazon ML Challenge 2025. The goal of this project was to predict product prices by combining insights from both textual descriptions and product images — leveraging the power of multi-modal learning.
+PriceVision is a multi-modal machine learning project. The goal of this project was to predict product prices by combining insights from both textual descriptions and product images — leveraging the power of multi-modal learning.
 
-This challenge involved processing and understanding 150K+ product data points, consisting of product titles, descriptions, and corresponding images, to build an efficient and accurate predictive model.
+This project involved processing and understanding 150K+ product data points, consisting of product titles, descriptions, and corresponding images, to build an efficient and accurate predictive model.
 
 ---
 
